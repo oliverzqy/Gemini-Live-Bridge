@@ -1,0 +1,18 @@
+PRODUCT_NAME = Shengtu
+PRODUCT_BUNDLE_IDENTIFIER = com.geminilivebridge.shengtu
+CURRENT_PROJECT_VERSION = 2
+MARKETING_VERSION = 0.2.0
+SWIFT_VERSION = 5.0
+CLANG_ENABLE_MODULES = YES
+SDKROOT = auto
+SUPPORTED_PLATFORMS = iphoneos iphonesimulator macosx
+TARGETED_DEVICE_FAMILY = 1
+IPHONEOS_DEPLOYMENT_TARGET = 17.0
+MACOSX_DEPLOYMENT_TARGET = 14.0
+GENERATE_INFOPLIST_FILE = YES
+INFOPLIST_KEY_CFBundleDisplayName = 声途
+INFOPLIST_KEY_NSMicrophoneUsageDescription = 在线对话期间将麦克风语音发送给 Google Gemini，结束时停止录音。
+INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*] = YES
+INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*] = YES
+INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*] = UIInterfaceOrientationPortrait
+CODE_SIGN_STYLE = Automatic

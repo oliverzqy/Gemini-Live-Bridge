@@ -1,0 +1,49 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 77;
+  objects = {
+    D13000000000000000000001 = {
+      isa = PBXProject;
+      attributes = { BuildIndependentTargetsInParallel = YES; LastSwiftUpdateCheck = 1620; };
+      buildConfigurationList = D13000000000000000000002;
+      developmentRegion = zh_CN;
+      hasScannedForEncodings = 0;
+      knownRegions = (zh_CN,en,Base);
+      mainGroup = D13000000000000000000003;
+      preferredProjectObjectVersion = 77;
+      productRefGroup = D13000000000000000000004;
+      projectDirPath = "";
+      projectRoot = "";
+      targets = (D13000000000000000000005);
+    };
+    D13000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (D13000000000000000000011,D13000000000000000000012);defaultConfigurationIsVisible = 0;defaultConfigurationName = Release;};
+    D13000000000000000000003 = {isa = PBXGroup; children = (D13000000000000000000006,D13000000000000000000004);sourceTree = "<group>";};
+    D13000000000000000000004 = {isa = PBXGroup; children = (D13000000000000000000007);name = Products;sourceTree = "<group>";};
+    D13000000000000000000005 = {
+      isa = PBXNativeTarget;
+      buildConfigurationList = D13000000000000000000008;
+      buildPhases = (D13000000000000000000009,D1300000000000000000000A,D1300000000000000000000B);
+      buildRules = ();
+      dependencies = ();
+      fileSystemSynchronizedGroups = (D13000000000000000000006);
+      name = Shengtu;
+      productName = Shengtu;
+      productReference = D13000000000000000000007;
+      productType = "com.apple.product-type.application";
+    };
+    D13000000000000000000006 = {isa = PBXFileSystemSynchronizedRootGroup; path = apple; sourceTree = "<group>";};
+    D13000000000000000000007 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Shengtu.app; sourceTree = BUILT_PRODUCTS_DIR;};
+    D13000000000000000000008 = {isa = XCConfigurationList;buildConfigurations = (D13000000000000000000013,D13000000000000000000014);defaultConfigurationIsVisible = 0;defaultConfigurationName = Release;};
+    D13000000000000000000009 = {isa = PBXSourcesBuildPhase;buildActionMask = 2147483647;files = ();runOnlyForDeploymentPostprocessing = 0;};
+    D1300000000000000000000A = {isa = PBXFrameworksBuildPhase;buildActionMask = 2147483647;files = ();runOnlyForDeploymentPostprocessing = 0;};
+    D1300000000000000000000B = {isa = PBXResourcesBuildPhase;buildActionMask = 2147483647;files = ();runOnlyForDeploymentPostprocessing = 0;};
+    D13000000000000000000011 = {isa = XCBuildConfiguration; buildSettings = {SWIFT_OPTIMIZATION_LEVEL = "-Onone";SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;}; name = Debug;};
+    D13000000000000000000012 = {isa = XCBuildConfiguration; buildSettings = {SWIFT_COMPILATION_MODE = wholemodule;SWIFT_OPTIMIZATION_LEVEL = "-O";}; name = Release;};
+    D13000000000000000000013 = {isa = XCBuildConfiguration; baseConfigurationReference = D13000000000000000000015;buildSettings = {}; name = Debug;};
+    D13000000000000000000014 = {isa = XCBuildConfiguration; baseConfigurationReference = D13000000000000000000015;buildSettings = {}; name = Release;};
+    D13000000000000000000015 = {isa = PBXFileReference;lastKnownFileType = text.xcconfig;path = Shengtu.xcconfig;sourceTree = SOURCE_ROOT;};
+  };
+  rootObject = D13000000000000000000001;
+}
