@@ -1,5 +1,9 @@
 # Gemini Live 本机语音适配器
 
+**[查看主程序 bridge.py](./bridge.py)** · [纯文本源码](https://raw.githubusercontent.com/oliverzqy/Gemini-Live-Bridge/main/bridge.py) · [下载全部源码 ZIP](https://codeload.github.com/oliverzqy/Gemini-Live-Bridge/zip/refs/heads/main)
+
+[语音文件测试 wav_check.py](./wav_check.py) · [离线测试 test_bridge.py](./test_bridge.py) · [依赖清单](./requirements.txt)
+
 这份原型将 Realtime 客户端的语音消息转换为 Google Gemini Live 1 的 WebSocket 消息。它只监听本机。默认不开机自启，不读取麦克风，不保存密钥。
 
 ## 能力和边界
