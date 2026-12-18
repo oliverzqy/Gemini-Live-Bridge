@@ -1,0 +1,26 @@
+# Local secrets and developer settings
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*.json
+
+# Audio and local logs
+*.wav
+*.pcm
+*.m4a
+*.mp3
+*.ogg
+*.flac
+*.log
+
+# Python and macOS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
